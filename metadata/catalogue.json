@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-thjmsth-116",
+  "source_url": "https://sarpur.is/is/collection/item/491584/",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Fyrirmyndabók",
+    "museum": "Þjóðminjasafn Íslands",
+    "museum_no": "A: Þ_ÞTh-116",
+    "dates": "1787 - 1800",
+    "year_from": "1787",
+    "year_to": "1800",
+    "people_on_record": "Höfundur: Jón Einarsson (1731 - 1798)",
+    "material": "Skinn / Viður / Pappír",
+    "dimensions": "17.3 x 10.5 cm",
+    "keywords": "Munsturbók",
+    "n_images": "104",
+    "record_id": "491584"
+  },
+  "overview": {
+    "catalogue_note": null
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [
+    {
+      "citation_as_listed": "Handíðir horfinnar aldar. Sjónabók frá Skaftafelli Þjms. Þ. og Þ. Th. 116. Inngangur eftir Elsu E. Guðjónsson. Reykjavík, 1994.",
+      "source_url": "https://sarpur.is/is/collection/item/491584/"
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
+      "role": "Source record snapshot in Sjónabók",
+      "record_id": "491584",
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
+      "role": "Sjónabók manuscript catalogue"
+    }
+  ],
+  "access_notes": [],
+  "manuscript_catalogue": {
+    "map_no": "6",
+    "id": "Þjms. Th 116",
+    "who": "Jón Einarsson",
+    "when_label": "c. 1787",
+    "when_start": "1787",
+    "when_end": "1787",
+    "date_on_record": "TRUE",
+    "where": "Skaftafell",
+    "place_type": "made here",
+    "country": "Iceland",
+    "repository": "Þjóðminjasafn Íslands",
+    "confidence": "high",
+    "source": "Handíðir horfinnar aldar: Sjónabók frá Skaftafelli (1994)"
+  },
+  "dataset_catalogue": {
+    "code": "Þjms. Th 116",
+    "title": "Sjónabók · Þjms. Th 116",
+    "author": "",
+    "place": "Skaftafell",
+    "year": "c. 1787",
+    "holder": "Þjóðminjasafn Íslands",
+    "accession": "Þjms. Th 116",
+    "rights": "Public-domain manuscript patterns",
+    "record_url": "https://sarpur.is/is/collection/item/491584/",
+    "status": "Digitised grids from the Sjónabók project"
+  },
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "recorded"
+  }
+}

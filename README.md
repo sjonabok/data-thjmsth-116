@@ -9,3 +9,5 @@ Digitised stitch grids from the manuscript held by Þjóðminjasafn Íslands. Th
 The files retain the upstream grid contents and names. `books/charts.csv` records each plate, chart group and original path. The `provenance/` directory records the manuscript and the upstream repeat, seed, alphabet and mark metadata available for it. The two-colour collection can include reduced repeat units, as described in Sjónabók.
 
 Manuscript public domain; photos Sarpur terms: private non-commercial use and credited social posts; other use needs permission (ljosmyndasafn@thjodminjasafn.is). This repository contains digital grids and previews. Please credit *Íslensk sjónabók* (Heimilisiðnaðarfélagið, Listaháskóli Íslands, Þjóðminjasafn Íslands, 2009) and HiDef Textiles.
+
+[Browse catalogue metadata and references](metadata/README.md).
