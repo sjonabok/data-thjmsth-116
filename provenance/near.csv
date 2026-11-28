@@ -1,0 +1,9 @@
+name,block,check,cells,where
+thjmsth_116_592,20x20,"diag, rot4, antidiag",8,6:16 6:22 16:6 16:32 22:6 22:32 32:16 32:22
+thjmsth_116_600_p3,25x115,mirror x,8,3:0 3:114 4:0 4:114 8:9 8:105 16:0 16:114
+thjmsth_116_600_p3,25x115,repeat 24,4,3:0 4:0 8:9 16:0
+thjmsth_116_606,62x62,turn,4,5:32 25:60 36:1 56:29
+thjmsth_116_606,62x62,rot4,4,5:32 29:5 36:1 60:36
+thjmsth_116_690_p1,23x23,mirror x,4,8:8 8:14 13:9 13:13
+thjmsth_116_690_p1,23x23,"mirror y, rot4",4,8:8 9:13 13:13 14:8
+thjmsth_116_690_p1,23x23,"turn, antidiag",4,8:8 9:9 13:13 14:14
