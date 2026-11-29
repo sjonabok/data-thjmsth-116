@@ -27,6 +27,13 @@
     {
       "citation_as_listed": "Handíðir horfinnar aldar. Sjónabók frá Skaftafelli Þjms. Þ. og Þ. Th. 116. Inngangur eftir Elsu E. Guðjónsson. Reykjavík, 1994.",
       "source_url": "https://sarpur.is/is/collection/item/491584/"
+    },
+    {
+      "title": "Íslensk sjónabók",
+      "url": "https://archive.org/details/islensksjonabok0000unse",
+      "year": 2009,
+      "role": "modern chart edition and upstream transcription source",
+      "scope": "Modern edition of this manuscript’s historical charts. Its accompanying EPS figures are the immediate source of the upstream TXT grids. See books/charts.csv for existing plate and upstream grid identifiers."
     }
   ],
   "linked_records": [
