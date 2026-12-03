@@ -11,3 +11,14 @@ The files retain the upstream grid contents and names. `books/charts.csv` record
 Manuscript public domain; photos Sarpur terms: private non-commercial use and credited social posts; other use needs permission (ljosmyndasafn@thjodminjasafn.is). This repository contains digital grids and previews. Please credit *Íslensk sjónabók* (Heimilisiðnaðarfélagið, Listaháskóli Íslands, Þjóðminjasafn Íslands, 2009) and HiDef Textiles.
 
 [Browse catalogue metadata and references](metadata/README.md).
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
