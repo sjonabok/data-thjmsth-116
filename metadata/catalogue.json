@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset": "sjonabok-data-thjmsth-116",
+  "dataset": "data-thjmsth-116",
   "source_url": "https://sarpur.is/is/collection/item/491584/",
   "assembled_on": "2026-11-28",
   "object": {
@@ -38,13 +38,13 @@
   ],
   "linked_records": [
     {
-      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
+      "url": "https://github.com/sjonabok/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
       "role": "Source record snapshot in Sjónabók",
       "record_id": "491584",
       "retrieved_on": "2026-11-25"
     },
     {
-      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
+      "url": "https://github.com/sjonabok/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
       "role": "Sjónabók manuscript catalogue"
     }
   ],
